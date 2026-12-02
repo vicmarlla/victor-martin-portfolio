@@ -1,3 +1,5 @@
+@import url(https://fonts.bunny.net/css?family=roboto:400,600);
+
 * {
     margin: 0;
     padding: 0;
@@ -5,101 +7,102 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.125rem;
     line-height: 1.6;
-    color: #333;
-    background-color: #f4f4f4;
+    color: black;
+    background-color: ghostwhite;
 }
 
 header {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: url("https://static.vecteezy.com/system/resources/previews/042/056/318/non_2x/8bit-pixel-art-night-sky-game-space-landscape-vector.jpg");
     color: white;
     text-align: center;
-    padding: 3rem 1rem;
+    padding: 3em 1em;
 }
 
 header h1 {
     font-size: 2.5rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.25em;
 }
 
 nav {
-    background-color: #333;
+    background-color: darkslategray;
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    padding: 1rem;
+    padding: 1em;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    padding: 0.5rem 1.5rem;
-    margin: 0.5rem;
-    border-radius: 5px;
-    transition: background-color 0.3s;
+    padding: 0.5em 1.5em;
+    margin: 0.5em;
+    border-radius: 0.05em;
+    transition: background-color 0.375s;
 }
 
 nav a:hover {
-    background-color: #667eea;
+    background-color: black;
 }
 
 section {
-    max-width: 900px;
-    margin: 2rem auto;
-    padding: 2rem;
+    max-width: 992px;
+    margin: 2em auto;
+    padding: 2em;
     background-color: white;
-    border-radius: 10px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 5em;
+    box-shadow: 0 1em 2.5em rgba(0,0,0,0.1);
 }
 
 h2 {
-    color: #667eea;
-    margin-bottom: 1rem;
-    border-bottom: 2px solid #667eea;
-    padding-bottom: 0.5rem;
+    color: navajowhite;
+    margin-bottom: 1em;
+    border-bottom: 1em solid navajowhite;
+    padding-bottom: 0.5em;
 }
 
 .proyecto {
-    background-color: #f9f9f9;
-    padding: 1.5rem;
-    margin: 1rem 0;
-    border-left: 4px solid #667eea;
-    border-radius: 5px;
+    background-color: lightgray;
+    padding: 1.5em;
+    margin: 1em 0;
+    border-left: 2em solid navajowhite;
+    border-radius: 2.5em;
 }
 
 .proyecto h3 {
-    color: #333;
-    margin-bottom: 0.5rem;
+    color: darkslategray;
+    margin-bottom: 0.5em;
 }
 
 #habilidades ul {
     list-style: none;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 1rem;
-    margin-top: 1rem;
+    gap: 1em;
+    margin-top: 1em;
 }
 
 #habilidades li {
-    background-color: #667eea;
+    background-color: navajowhite;
     color: white;
-    padding: 1rem;
+    padding: 1em;
     text-align: center;
-    border-radius: 5px;
-    transition: transform 0.3s;
+    border-radius: 2.5em;
+    transition: transform 0.375s;
 }
 
 #habilidades li:hover {
-    transform: translateY(-5px);
+    transform: translateY(-2.5em);
 }
 
 footer {
-    background-color: #333;
+    background-color: darkslategray;
     color: white;
     text-align: center;
-    padding: 1.5rem;
-    margin-top: 2rem;
+    padding: 1.5em;
+    margin-top: 2em;
 }
 
 @media (max-width: 768px) {
@@ -108,7 +111,7 @@ footer {
     }
 
     section {
-        margin: 1rem;
-        padding: 1.5rem;
+        margin: 1em;
+        padding: 1.5em;
     }
 }
